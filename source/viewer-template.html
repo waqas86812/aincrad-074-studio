@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Floor 074 · Original Environment Kit</title>
+<style>
+:root{color-scheme:dark;--bg:#111714;--panel:#1d2621;--line:#35423a;--text:#eceee4;--muted:#b0bcb0;--accent:#b6d59b}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,"Noto Sans TC","Microsoft JhengHei",sans-serif}header{padding:26px 32px 18px;border-bottom:1px solid var(--line)}h1{margin:0;font-weight:600;font-size:25px;letter-spacing:.04em}header p{margin:4px 0 0;color:var(--muted);font-size:13px}main{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 100px)}aside{background:var(--panel);padding:21px 19px;border-right:1px solid var(--line)}h2{font-size:13px;letter-spacing:.06em;color:var(--muted);font-weight:500;margin:0 0 13px}.assets{display:grid;gap:3px}.asset{cursor:pointer;text-align:left;border:0;border-radius:6px;background:transparent;color:var(--text);padding:10px 11px;font:inherit;display:flex;align-items:center;justify-content:space-between;gap:4px}.asset:hover{background:#2c3730}.asset.active{background:#d0dfa8;color:#1a271b;font-weight:650}.asset small{font-size:10px;opacity:.65}section{min-width:0;padding:20px 24px}.heading{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}#title{font-size:22px;font-weight:650;margin:0}.id{font-size:12px;color:var(--muted)}.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}button.ctrl{background:#2b3931;border:1px solid #526254;border-radius:7px;color:var(--text);padding:8px 12px;font:inherit;cursor:pointer}button.ctrl.on{background:#a4be86;color:#152015;border-color:#b6d59b}button:focus-visible{outline:2px solid #e0d39d;outline-offset:2px}.stage{position:relative;margin:17px 0 14px;height:min(62vh,650px);min-height:320px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#b9c6bc}canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}.overlay{position:absolute;left:12px;bottom:10px;padding:5px 10px;border-radius:5px;background:#16201cd9;font-size:12px;pointer-events:none}.error{display:none;position:absolute;inset:0;align-items:center;justify-content:center;background:#17251b;color:#f6dec0;padding:20px;text-align:center}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat{border:1px solid var(--line);background:var(--panel);padding:12px 10px;border-radius:8px;min-width:0}.stat b{display:block;font-size:16px;color:var(--accent);white-space:nowrap}.stat span{color:var(--muted);font-size:12px}#note{color:var(--muted);font-size:13px;margin:15px 0}.footer{color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:13px} @media(max-width:760px){main{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line);padding:14px}.assets{grid-template-columns:repeat(2,1fr)}.asset{font-size:13px;padding:6px}section{padding:15px}.stats{grid-template-columns:repeat(2,1fr)}header{padding:18px}h1{font-size:20px}.stage{height:52vh}}
+</style>
+</head>
+<body><header><h1>第 74 層｜原創場景資產試作</h1><p>實際 GLB 幾何模型 · 離線檢視 · 尚未接入遊戲</p></header>
+<main><aside><h2>模型資產</h2><div id="assets" class="assets"></div></aside><section>
+<div class="heading"><div><div id="title"></div><div id="assetid" class="id"></div></div><div class="tools"><button id="collision" class="ctrl" type="button" aria-pressed="false">顯示碰撞代理</button><button id="reset" class="ctrl" type="button">重設視角</button></div></div>
+<div class="stage"><canvas id="view" aria-label="互動 3D 模型檢視" tabindex="0"></canvas><div class="overlay">拖曳旋轉 • 滾輪縮放 • 橘色＝碰撞代理</div><div id="error" class="error"></div></div>
+<div class="stats"><div class="stat"><b id="size"></b><span>GLB 體積</span></div><div class="stat"><b id="dim"></b><span>XYZ 尺寸（公尺）</span></div><div class="stat"><b id="tri"></b><span>三角面</span></div><div class="stat"><b id="cols"></b><span>碰撞箱</span></div></div><p id="note"></p><div class="footer">預覽直接解析包內 GLB 的頂點、三角面、法線及材質色。顯示碰撞代理只供檢查；此頁不包含玩家、物理引擎或遊戲存檔。</div>
+</section></main>
+<script id="bundle" type="application/json">__BUNDLE__</script>
+<script>
+'use strict';
+const bundle=JSON.parse(document.getElementById('bundle').textContent), canvas=document.getElementById('view'), gl=canvas.getContext('webgl2',{alpha:false,antialias:true});
+const ui=id=>document.getElementById(id);
+const showError=e=>{ui('error').style.display='flex';ui('error').textContent='3D 預覽無法啟動：'+e.message+'。請用 Chrome、Edge 或 Blender 開啟 GLB。';console.error(e)};
+if(!gl)showError(new Error('WebGL 2 不可用'));
+const norm=a=>{const n=Math.hypot(...a)||1;return a.map(v=>v/n)},cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),sub=(a,b)=>a.map((v,i)=>v-b[i]);
+function lookAt(eye,target){let z=norm(sub(eye,target)),x=norm(cross([0,1,0],z)),y=cross(z,x);return [x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dot(x,eye),-dot(y,eye),-dot(z,eye),1]}
+function perspective(fov,aspect,near,far){let f=1/Math.tan(fov/2),nf=1/(near-far);return [f/aspect,0,0,0,0,f,0,0,0,0,(far+near)*nf,-1,0,0,2*far*near*nf,0]}
+function multiply(a,b){let m=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++)for(let k=0;k<4;k++)m[c*4+r]+=a[k*4+r]*b[c*4+k];return m}
+let program, loc={},draws=[],proxy=[],grid=null,active=0,yaw=.78,pitch=.45,dist=12,origin=[0,1,0],radius=5,showProxy=false,dirty=true;
+function shader(type,source){let s=gl.createShader(type);gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(s));return s}
+function setup(){program=gl.createProgram();gl.attachShader(program,shader(gl.VERTEX_SHADER,`#version 300 es
+layout(location=0) in vec3 pos; layout(location=1) in vec3 normal;
+uniform mat4 mvp; out vec3 n; out vec3 p;
+void main(){p=pos;n=normal;gl_Position=mvp*vec4(pos,1.0);}`));gl.attachShader(program,shader(gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float; in vec3 n; in vec3 p; uniform vec4 color; uniform bool overlay; uniform bool line; out vec4 frag;
+void main(){if(line){frag=color;return;} vec3 N=normalize(n);if(!gl_FrontFacing)N=-N;
+float key=max(dot(N,normalize(vec3(-.5,.85,.6))),0.);float fill=max(dot(N,normalize(vec3(.7,.3,-.8))),0.);
+vec3 rgb=pow(max(color.rgb*(.48+.59*key+.16*fill),vec3(0.)),vec3(1./2.2));
+frag=overlay?vec4(1.,.47,.11,.29):vec4(rgb,color.a);}`));
+gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(program));
+for(let k of ['mvp','color','overlay','line'])loc[k]=gl.getUniformLocation(program,k);
+gl.enable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);
+}
+function makeDraw(pos,nor,ind,color){const vao=gl.createVertexArray(),buffers=[];gl.bindVertexArray(vao);
+for(let [i,data] of [[0,pos],[1,nor]]){const buf=gl.createBuffer();buffers.push(buf);gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,3,gl.FLOAT,false,0,0)}
+const b=gl.createBuffer();buffers.push(b);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,b);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ind,gl.STATIC_DRAW);
+gl.bindVertexArray(null);return {vao,buffers,count:ind.length,type:ind instanceof Uint32Array?gl.UNSIGNED_INT:ind instanceof Uint16Array?gl.UNSIGNED_SHORT:gl.UNSIGNED_BYTE,color};
+}
+function deleteDraws(a){for(let d of a){gl.deleteVertexArray(d.vao);d.buffers.forEach(b=>gl.deleteBuffer(b))}}
+function parseGLB(b64){const raw=atob(b64),data=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)data[i]=raw.charCodeAt(i);const dv=new DataView(data.buffer);if(dv.getUint32(0,true)!==0x46546c67)throw Error('GLB header');
+const jl=dv.getUint32(12,true),j=JSON.parse(new TextDecoder().decode(data.subarray(20,20+jl))),bin=28+jl;
+function access(i){const a=j.accessors[i],v=j.bufferViews[a.bufferView],off=bin+(v.byteOffset||0)+(a.byteOffset||0),count=a.count*(a.type==='VEC3'?3:1);
+const ctor={5126:Float32Array,5125:Uint32Array,5123:Uint16Array,5121:Uint8Array}[a.componentType];if(!ctor||v.byteStride)throw Error('不支援的 GLB accessor');return new ctor(data.buffer,off,count)}
+const result=[];for(let node of j.nodes){if(node.mesh===undefined)continue;if(node.matrix||node.translation||node.rotation||node.scale)throw Error('此離線檢視器僅支援本套已烘焙座標模型');for(let p of j.meshes[node.mesh].primitives){const color=j.materials[p.material].pbrMetallicRoughness.baseColorFactor||[.6,.6,.6,1];result.push(makeDraw(access(p.attributes.POSITION),access(p.attributes.NORMAL),access(p.indices),color))}}return result}
+function buildGrid(){if(grid)deleteDraws([grid]);const extent=Math.max(4,Math.ceil(radius*1.3)),positions=[],indices=[];for(let i=-extent;i<=extent;i++){let b=positions.length/3;positions.push(-extent,-.025,i,extent,-.025,i,i,-.025,-extent,i,-.025,extent);indices.push(b,b+1,b+2,b+3)}grid=makeDraw(new Float32Array(positions),new Float32Array(positions.length),new Uint16Array(indices),[.31,.38,.34,1]);}
+function reset(){yaw=.72;pitch=.40;dist=radius*2.75;dirty=true}
+function selectAsset(i){active=i;const item=bundle[i];document.querySelectorAll('.asset').forEach((e,j)=>e.classList.toggle('active',i===j));ui('title').textContent=item.title_zh;ui('assetid').textContent=item.id;ui('size').textContent=(item.bytes/1024).toFixed(0)+' KB';ui('dim').textContent=item.dimensions_gltf_xyz_m.map(v=>v.toFixed(1)).join(' × ');ui('tri').textContent=item.triangles.toLocaleString();ui('cols').textContent=item.collider_count;ui('note').textContent=item.note;ui('collision').disabled=!item.proxy;ui('collision').textContent=item.proxy?'顯示碰撞代理':'無阻擋碰撞';ui('collision').classList.remove('on');ui('collision').setAttribute('aria-pressed','false');showProxy=false;
+if(!gl)return;try{deleteDraws(draws);deleteDraws(proxy);draws=parseGLB(item.glb);proxy=item.proxy?parseGLB(item.proxy):[];origin=item.center;radius=Math.max(1,Math.hypot(...item.dimensions_gltf_xyz_m)/2);buildGrid();reset();canvas.dataset.loaded=item.id}catch(e){showError(e)}}
+function render(){if(!gl)return;const r=Math.min(2,devicePixelRatio||1),w=Math.round(canvas.clientWidth*r),h=Math.round(canvas.clientHeight*r);if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;dirty=true}if(dirty&&draws.length&&w&&h){dirty=false;gl.viewport(0,0,w,h);gl.clearColor(.68,.73,.69,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.useProgram(program);
+const e=[origin[0]+Math.cos(pitch)*Math.sin(yaw)*dist,origin[1]+Math.sin(pitch)*dist,origin[2]+Math.cos(pitch)*Math.cos(yaw)*dist];
+gl.uniformMatrix4fv(loc.mvp,false,multiply(perspective(Math.PI/4,w/h,.03,Math.max(200,radius*20)),lookAt(e,origin)));gl.uniform1i(loc.overlay,0);
+gl.uniform1i(loc.line,1);gl.uniform4fv(loc.color,grid.color);gl.bindVertexArray(grid.vao);gl.drawElements(gl.LINES,grid.count,grid.type,0);gl.uniform1i(loc.line,0);
+for(let d of draws){gl.uniform4fv(loc.color,d.color);gl.bindVertexArray(d.vao);gl.drawElements(gl.TRIANGLES,d.count,d.type,0)}
+if(showProxy){gl.disable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.uniform1i(loc.overlay,1);for(let d of proxy){gl.bindVertexArray(d.vao);gl.drawElements(gl.TRIANGLES,d.count,d.type,0)}gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND)}gl.bindVertexArray(null);}
+requestAnimationFrame(render)}
+bundle.forEach((a,i)=>{const b=document.createElement('button');b.className='asset';b.type='button';let label=document.createElement('span');label.textContent=a.title_zh;b.append(label);const s=document.createElement('small');s.textContent=a.id.split('-').slice(0,1).join('');b.append(s);b.onclick=()=>selectAsset(i);ui('assets').append(b)});
+ui('collision').onclick=()=>{showProxy=!showProxy;ui('collision').classList.toggle('on',showProxy);ui('collision').textContent=showProxy?'隱藏碰撞代理':'顯示碰撞代理';ui('collision').setAttribute('aria-pressed',String(showProxy));dirty=true};
+ui('reset').onclick=reset;
+let drag=null;canvas.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId);canvas.style.cursor='grabbing'});canvas.addEventListener('pointermove',e=>{if(!drag)return;yaw-=(e.clientX-drag.x)*.009;pitch=Math.max(-1.35,Math.min(1.35,pitch+(e.clientY-drag.y)*.009));drag={x:e.clientX,y:e.clientY};dirty=true});for(let k of ['pointerup','pointercancel'])canvas.addEventListener(k,()=>{drag=null;canvas.style.cursor='grab'});
+canvas.addEventListener('wheel',e=>{e.preventDefault();dist=Math.max(radius*.65,Math.min(radius*10,dist*Math.exp(e.deltaY*.0011)));dirty=true},{passive:false});
+canvas.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();if(e.key==='ArrowLeft')yaw+=.12;if(e.key==='ArrowRight')yaw-=.12;if(e.key==='ArrowUp')pitch=Math.min(1.35,pitch+.12);if(e.key==='ArrowDown')pitch=Math.max(-1.35,pitch-.12);dirty=true}});
+try{if(gl){setup();selectAsset(0);requestAnimationFrame(render)}else selectAsset(0)}catch(e){showError(e)}
+</script></body></html>

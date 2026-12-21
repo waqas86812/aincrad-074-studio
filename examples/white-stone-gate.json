@@ -1,0 +1,14 @@
+{
+  "schema": "aincrad-studio.config.v1",
+  "parameters": {
+    "type": "gate",
+    "palette": "ivory",
+    "seed": 75,
+    "width": 4.5,
+    "height": 3.5,
+    "depth": 1.2,
+    "thick": 0.8,
+    "segments": 19,
+    "wing": 2.5
+  }
+}

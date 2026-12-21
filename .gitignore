@@ -1,0 +1,9 @@
+# Local editor and temporary outputs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+regenerated/
+*.blend1

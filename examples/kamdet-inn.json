@@ -1,0 +1,15 @@
+{
+  "schema": "aincrad-studio.config.v1",
+  "parameters": {
+    "type": "cottage",
+    "palette": "frontier",
+    "seed": 74,
+    "width": 10,
+    "depth": 7,
+    "height": 4,
+    "pitch": 38,
+    "door": 1.6,
+    "windows": 4,
+    "detail": 2
+  }
+}

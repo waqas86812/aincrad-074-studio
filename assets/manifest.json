@@ -1,0 +1,1886 @@
+{
+  "kit": "F074 Original Frontier Environment Kit",
+  "version": "0.1-art-test",
+  "coordinate_system": "GLB is glTF Y-up, metres; Blender source is Z-up; collision JSON includes both axes.",
+  "human_reviewed": false,
+  "ai_assisted": true,
+  "runtime_validated": false,
+  "models": [
+    {
+      "id": "stone-cottage",
+      "title_zh": "陶瓦石砌旅舍樣板",
+      "file": "models/stone-cottage.glb",
+      "bytes": 2858828,
+      "triangles_source": 48952,
+      "dimensions_blender_xyz_m": [
+        8.88,
+        7.33,
+        6.5
+      ],
+      "dimensions_gltf_xyz_m": [
+        8.88,
+        6.5,
+        7.33
+      ],
+      "collider_count": 13,
+      "colliders": [
+        {
+          "center_blender_m": [
+            0,
+            0,
+            0.05
+          ],
+          "size_blender_m": [
+            8.4,
+            6.2,
+            0.1
+          ],
+          "center_gltf_m": [
+            0,
+            0.05,
+            0
+          ],
+          "size_gltf_m": [
+            8.4,
+            0.1,
+            6.2
+          ],
+          "kind": "floor"
+        },
+        {
+          "center_blender_m": [
+            -3.2,
+            -2.9,
+            1.85
+          ],
+          "size_blender_m": [
+            1.6,
+            0.32,
+            3.7
+          ],
+          "center_gltf_m": [
+            -3.2,
+            1.85,
+            2.9
+          ],
+          "size_gltf_m": [
+            1.6,
+            3.7,
+            0.32
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.55,
+            -2.9,
+            0.675
+          ],
+          "size_blender_m": [
+            1.65,
+            0.32,
+            1.35
+          ],
+          "center_gltf_m": [
+            -1.55,
+            0.675,
+            2.9
+          ],
+          "size_gltf_m": [
+            1.65,
+            1.35,
+            0.32
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.55,
+            -2.9,
+            0.675
+          ],
+          "size_blender_m": [
+            1.65,
+            0.32,
+            1.35
+          ],
+          "center_gltf_m": [
+            1.55,
+            0.675,
+            2.9
+          ],
+          "size_gltf_m": [
+            1.65,
+            1.35,
+            0.32
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            3.2,
+            -2.9,
+            1.85
+          ],
+          "size_blender_m": [
+            1.6,
+            0.32,
+            3.7
+          ],
+          "center_gltf_m": [
+            3.2,
+            1.85,
+            2.9
+          ],
+          "size_gltf_m": [
+            1.6,
+            3.7,
+            0.32
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.55,
+            -2.9,
+            3.16
+          ],
+          "size_blender_m": [
+            1.65,
+            0.32,
+            1.08
+          ],
+          "center_gltf_m": [
+            -1.55,
+            3.16,
+            2.9
+          ],
+          "size_gltf_m": [
+            1.65,
+            1.08,
+            0.32
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.55,
+            -2.9,
+            3.16
+          ],
+          "size_blender_m": [
+            1.65,
+            0.32,
+            1.08
+          ],
+          "center_gltf_m": [
+            1.55,
+            3.16,
+            2.9
+          ],
+          "size_gltf_m": [
+            1.65,
+            1.08,
+            0.32
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            0,
+            -2.9,
+            3.125
+          ],
+          "size_blender_m": [
+            1.5,
+            0.32,
+            1.1500000000000004
+          ],
+          "center_gltf_m": [
+            0,
+            3.125,
+            2.9
+          ],
+          "size_gltf_m": [
+            1.5,
+            1.1500000000000004,
+            0.32
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -4.0,
+            0,
+            1.85
+          ],
+          "size_blender_m": [
+            0.32,
+            5.8,
+            3.7
+          ],
+          "center_gltf_m": [
+            -4.0,
+            1.85,
+            0
+          ],
+          "size_gltf_m": [
+            0.32,
+            3.7,
+            5.8
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            4.0,
+            0,
+            1.85
+          ],
+          "size_blender_m": [
+            0.32,
+            5.8,
+            3.7
+          ],
+          "center_gltf_m": [
+            4.0,
+            1.85,
+            0
+          ],
+          "size_gltf_m": [
+            0.32,
+            3.7,
+            5.8
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            0,
+            2.9,
+            1.85
+          ],
+          "size_blender_m": [
+            8.0,
+            0.32,
+            3.7
+          ],
+          "center_gltf_m": [
+            0,
+            1.85,
+            -2.9
+          ],
+          "size_gltf_m": [
+            8.0,
+            3.7,
+            0.32
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.55,
+            -2.95,
+            1.985
+          ],
+          "size_blender_m": [
+            1.5,
+            0.1,
+            1.27
+          ],
+          "center_gltf_m": [
+            -1.55,
+            1.985,
+            2.95
+          ],
+          "size_gltf_m": [
+            1.5,
+            1.27,
+            0.1
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.55,
+            -2.95,
+            1.985
+          ],
+          "size_blender_m": [
+            1.5,
+            0.1,
+            1.27
+          ],
+          "center_gltf_m": [
+            1.55,
+            1.985,
+            2.95
+          ],
+          "size_gltf_m": [
+            1.5,
+            1.27,
+            0.1
+          ],
+          "kind": "solid"
+        }
+      ],
+      "note": "門洞淨寬1.50m；原創民居，內部有地板、窗、梁。碰撞箱保留開門通道；屋頂不作可行走面。",
+      "collision_file": "collision/stone-cottage-proxy.glb",
+      "triangles": 48952,
+      "sha256": "63f37e03860b320c01e6948c3c01b7536dd52a80a1f6ace929aea2cbaeba0400",
+      "bounds_gltf_m": {
+        "min": [
+          -4.440000057220459,
+          0.0,
+          -3.4499998092651367
+        ],
+        "max": [
+          4.440000057220459,
+          6.5,
+          3.880000114440918
+        ]
+      }
+    },
+    {
+      "id": "courtyard-gate",
+      "title_zh": "石造拱門與矮城牆",
+      "file": "models/courtyard-gate.glb",
+      "bytes": 560808,
+      "triangles_source": 9604,
+      "dimensions_blender_xyz_m": [
+        11.92,
+        1.56,
+        5.995
+      ],
+      "dimensions_gltf_xyz_m": [
+        11.92,
+        5.995,
+        1.56
+      ],
+      "collider_count": 5,
+      "colliders": [
+        {
+          "center_blender_m": [
+            -2.65,
+            0,
+            2.5
+          ],
+          "size_blender_m": [
+            1.5,
+            1.4,
+            5.0
+          ],
+          "center_gltf_m": [
+            -2.65,
+            2.5,
+            0
+          ],
+          "size_gltf_m": [
+            1.5,
+            5.0,
+            1.4
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -4.65,
+            0,
+            1.325
+          ],
+          "size_blender_m": [
+            2.5,
+            0.78,
+            2.65
+          ],
+          "center_gltf_m": [
+            -4.65,
+            1.325,
+            0
+          ],
+          "size_gltf_m": [
+            2.5,
+            2.65,
+            0.78
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            2.65,
+            0,
+            2.5
+          ],
+          "size_blender_m": [
+            1.5,
+            1.4,
+            5.0
+          ],
+          "center_gltf_m": [
+            2.65,
+            2.5,
+            0
+          ],
+          "size_gltf_m": [
+            1.5,
+            5.0,
+            1.4
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            4.65,
+            0,
+            1.325
+          ],
+          "size_blender_m": [
+            2.5,
+            0.78,
+            2.65
+          ],
+          "center_gltf_m": [
+            4.65,
+            1.325,
+            0
+          ],
+          "size_gltf_m": [
+            2.5,
+            2.65,
+            0.78
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            0,
+            0,
+            4.96
+          ],
+          "size_blender_m": [
+            3.8,
+            1.25,
+            0.5
+          ],
+          "center_gltf_m": [
+            0,
+            4.96,
+            0
+          ],
+          "size_gltf_m": [
+            3.8,
+            0.5,
+            1.25
+          ],
+          "kind": "solid"
+        }
+      ],
+      "note": "淨寬3.8m、中央拱洞通行。拱石與側牆為獨立幾何，碰撞以柱與拱頂保守箱體表示。",
+      "collision_file": "collision/courtyard-gate-proxy.glb",
+      "triangles": 9604,
+      "sha256": "75c1b28e71a8289366bc6c1ae75db34ca7b33e923faf29a24b15ca5145c615ad",
+      "bounds_gltf_m": {
+        "min": [
+          -5.960000038146973,
+          0.0,
+          -0.7799999713897705
+        ],
+        "max": [
+          5.960000038146973,
+          5.994999885559082,
+          0.7799999713897705
+        ]
+      }
+    },
+    {
+      "id": "stone-stair",
+      "title_zh": "石階與平台",
+      "file": "models/stone-stair.glb",
+      "bytes": 99472,
+      "triangles_source": 1628,
+      "dimensions_blender_xyz_m": [
+        3.64,
+        4.415,
+        1.81
+      ],
+      "dimensions_gltf_xyz_m": [
+        3.64,
+        1.81,
+        4.415
+      ],
+      "collider_count": 28,
+      "colliders": [
+        {
+          "center_blender_m": [
+            0,
+            -1.52,
+            0.085
+          ],
+          "size_blender_m": [
+            3.0,
+            0.38,
+            0.17
+          ],
+          "center_gltf_m": [
+            0,
+            0.085,
+            1.52
+          ],
+          "size_gltf_m": [
+            3.0,
+            0.17,
+            0.38
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            -1.1400000000000001,
+            0.17
+          ],
+          "size_blender_m": [
+            3.0,
+            0.38,
+            0.34
+          ],
+          "center_gltf_m": [
+            0,
+            0.17,
+            1.1400000000000001
+          ],
+          "size_gltf_m": [
+            3.0,
+            0.34,
+            0.38
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            -0.76,
+            0.255
+          ],
+          "size_blender_m": [
+            3.0,
+            0.38,
+            0.51
+          ],
+          "center_gltf_m": [
+            0,
+            0.255,
+            0.76
+          ],
+          "size_gltf_m": [
+            3.0,
+            0.51,
+            0.38
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            -0.3799999999999999,
+            0.34
+          ],
+          "size_blender_m": [
+            3.0,
+            0.38,
+            0.68
+          ],
+          "center_gltf_m": [
+            0,
+            0.34,
+            0.3799999999999999
+          ],
+          "size_gltf_m": [
+            3.0,
+            0.68,
+            0.38
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            0.0,
+            0.42500000000000004
+          ],
+          "size_blender_m": [
+            3.0,
+            0.38,
+            0.8500000000000001
+          ],
+          "center_gltf_m": [
+            0,
+            0.42500000000000004,
+            -0.0
+          ],
+          "size_gltf_m": [
+            3.0,
+            0.8500000000000001,
+            0.38
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            0.3799999999999999,
+            0.51
+          ],
+          "size_blender_m": [
+            3.0,
+            0.38,
+            1.02
+          ],
+          "center_gltf_m": [
+            0,
+            0.51,
+            -0.3799999999999999
+          ],
+          "size_gltf_m": [
+            3.0,
+            1.02,
+            0.38
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            0.7600000000000002,
+            0.5950000000000001
+          ],
+          "size_blender_m": [
+            3.0,
+            0.38,
+            1.1900000000000002
+          ],
+          "center_gltf_m": [
+            0,
+            0.5950000000000001,
+            -0.7600000000000002
+          ],
+          "size_gltf_m": [
+            3.0,
+            1.1900000000000002,
+            0.38
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            1.1400000000000001,
+            0.68
+          ],
+          "size_blender_m": [
+            3.0,
+            0.38,
+            1.36
+          ],
+          "center_gltf_m": [
+            0,
+            0.68,
+            -1.1400000000000001
+          ],
+          "size_gltf_m": [
+            3.0,
+            1.36,
+            0.38
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            1.52,
+            0.765
+          ],
+          "size_blender_m": [
+            3.0,
+            0.38,
+            1.53
+          ],
+          "center_gltf_m": [
+            0,
+            0.765,
+            -1.52
+          ],
+          "size_gltf_m": [
+            3.0,
+            1.53,
+            0.38
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            -1.65,
+            -1.52,
+            0.22500000000000003
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            0.45000000000000007
+          ],
+          "center_gltf_m": [
+            -1.65,
+            0.22500000000000003,
+            1.52
+          ],
+          "size_gltf_m": [
+            0.32,
+            0.45000000000000007,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.65,
+            -1.1400000000000001,
+            0.31000000000000005
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            0.6200000000000001
+          ],
+          "center_gltf_m": [
+            -1.65,
+            0.31000000000000005,
+            1.1400000000000001
+          ],
+          "size_gltf_m": [
+            0.32,
+            0.6200000000000001,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.65,
+            -0.76,
+            0.395
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            0.79
+          ],
+          "center_gltf_m": [
+            -1.65,
+            0.395,
+            0.76
+          ],
+          "size_gltf_m": [
+            0.32,
+            0.79,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.65,
+            -0.3799999999999999,
+            0.48000000000000004
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            0.9600000000000001
+          ],
+          "center_gltf_m": [
+            -1.65,
+            0.48000000000000004,
+            0.3799999999999999
+          ],
+          "size_gltf_m": [
+            0.32,
+            0.9600000000000001,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.65,
+            0.0,
+            0.5650000000000001
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            1.1300000000000001
+          ],
+          "center_gltf_m": [
+            -1.65,
+            0.5650000000000001,
+            -0.0
+          ],
+          "size_gltf_m": [
+            0.32,
+            1.1300000000000001,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.65,
+            0.3799999999999999,
+            0.65
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            1.3
+          ],
+          "center_gltf_m": [
+            -1.65,
+            0.65,
+            -0.3799999999999999
+          ],
+          "size_gltf_m": [
+            0.32,
+            1.3,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.65,
+            0.7600000000000002,
+            0.7350000000000001
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            1.4700000000000002
+          ],
+          "center_gltf_m": [
+            -1.65,
+            0.7350000000000001,
+            -0.7600000000000002
+          ],
+          "size_gltf_m": [
+            0.32,
+            1.4700000000000002,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.65,
+            1.1400000000000001,
+            0.8200000000000001
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            1.6400000000000001
+          ],
+          "center_gltf_m": [
+            -1.65,
+            0.8200000000000001,
+            -1.1400000000000001
+          ],
+          "size_gltf_m": [
+            0.32,
+            1.6400000000000001,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            -1.65,
+            1.52,
+            0.905
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            1.81
+          ],
+          "center_gltf_m": [
+            -1.65,
+            0.905,
+            -1.52
+          ],
+          "size_gltf_m": [
+            0.32,
+            1.81,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.65,
+            -1.52,
+            0.22500000000000003
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            0.45000000000000007
+          ],
+          "center_gltf_m": [
+            1.65,
+            0.22500000000000003,
+            1.52
+          ],
+          "size_gltf_m": [
+            0.32,
+            0.45000000000000007,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.65,
+            -1.1400000000000001,
+            0.31000000000000005
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            0.6200000000000001
+          ],
+          "center_gltf_m": [
+            1.65,
+            0.31000000000000005,
+            1.1400000000000001
+          ],
+          "size_gltf_m": [
+            0.32,
+            0.6200000000000001,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.65,
+            -0.76,
+            0.395
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            0.79
+          ],
+          "center_gltf_m": [
+            1.65,
+            0.395,
+            0.76
+          ],
+          "size_gltf_m": [
+            0.32,
+            0.79,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.65,
+            -0.3799999999999999,
+            0.48000000000000004
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            0.9600000000000001
+          ],
+          "center_gltf_m": [
+            1.65,
+            0.48000000000000004,
+            0.3799999999999999
+          ],
+          "size_gltf_m": [
+            0.32,
+            0.9600000000000001,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.65,
+            0.0,
+            0.5650000000000001
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            1.1300000000000001
+          ],
+          "center_gltf_m": [
+            1.65,
+            0.5650000000000001,
+            -0.0
+          ],
+          "size_gltf_m": [
+            0.32,
+            1.1300000000000001,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.65,
+            0.3799999999999999,
+            0.65
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            1.3
+          ],
+          "center_gltf_m": [
+            1.65,
+            0.65,
+            -0.3799999999999999
+          ],
+          "size_gltf_m": [
+            0.32,
+            1.3,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.65,
+            0.7600000000000002,
+            0.7350000000000001
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            1.4700000000000002
+          ],
+          "center_gltf_m": [
+            1.65,
+            0.7350000000000001,
+            -0.7600000000000002
+          ],
+          "size_gltf_m": [
+            0.32,
+            1.4700000000000002,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.65,
+            1.1400000000000001,
+            0.8200000000000001
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            1.6400000000000001
+          ],
+          "center_gltf_m": [
+            1.65,
+            0.8200000000000001,
+            -1.1400000000000001
+          ],
+          "size_gltf_m": [
+            0.32,
+            1.6400000000000001,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            1.65,
+            1.52,
+            0.905
+          ],
+          "size_blender_m": [
+            0.32,
+            0.38,
+            1.81
+          ],
+          "center_gltf_m": [
+            1.65,
+            0.905,
+            -1.52
+          ],
+          "size_gltf_m": [
+            0.32,
+            1.81,
+            0.38
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            0,
+            2.18,
+            0.765
+          ],
+          "size_blender_m": [
+            3.64,
+            1.0,
+            1.53
+          ],
+          "center_gltf_m": [
+            0,
+            0.765,
+            -2.18
+          ],
+          "size_gltf_m": [
+            3.64,
+            1.53,
+            1.0
+          ],
+          "kind": "landing"
+        }
+      ],
+      "note": "9 級、每級高0.17m、踏面0.38m，逐級碰撞。",
+      "collision_file": "collision/stone-stair-proxy.glb",
+      "triangles": 1628,
+      "sha256": "0fbd2680d8cd266163fb78af6f6b55732bb17b20eeca9e17e00784de8b055753",
+      "bounds_gltf_m": {
+        "min": [
+          -1.8200000524520874,
+          0.0,
+          -2.680000066757202
+        ],
+        "max": [
+          1.8200000524520874,
+          1.809999942779541,
+          1.7350000143051147
+        ]
+      }
+    },
+    {
+      "id": "timber-bridge",
+      "title_zh": "木橋與石橋台",
+      "file": "models/timber-bridge.glb",
+      "bytes": 272940,
+      "triangles_source": 4544,
+      "dimensions_blender_xyz_m": [
+        3.75,
+        9.56,
+        1.505
+      ],
+      "dimensions_gltf_xyz_m": [
+        3.75,
+        1.505,
+        9.56
+      ],
+      "collider_count": 9,
+      "colliders": [
+        {
+          "center_blender_m": [
+            0,
+            -3.55,
+            0.24
+          ],
+          "size_blender_m": [
+            3.75,
+            0.72,
+            0.48
+          ],
+          "center_gltf_m": [
+            0,
+            0.24,
+            3.55
+          ],
+          "size_gltf_m": [
+            3.75,
+            0.48,
+            0.72
+          ],
+          "kind": "abutment"
+        },
+        {
+          "center_blender_m": [
+            0,
+            3.55,
+            0.24
+          ],
+          "size_blender_m": [
+            3.75,
+            0.72,
+            0.48
+          ],
+          "center_gltf_m": [
+            0,
+            0.24,
+            -3.55
+          ],
+          "size_gltf_m": [
+            3.75,
+            0.48,
+            0.72
+          ],
+          "kind": "abutment"
+        },
+        {
+          "center_blender_m": [
+            0,
+            0,
+            0.57
+          ],
+          "size_blender_m": [
+            3.42,
+            7.88,
+            0.14
+          ],
+          "center_gltf_m": [
+            0,
+            0.57,
+            0
+          ],
+          "size_gltf_m": [
+            3.42,
+            0.14,
+            7.88
+          ],
+          "kind": "deck"
+        },
+        {
+          "center_blender_m": [
+            0,
+            -4.15,
+            0.215
+          ],
+          "size_blender_m": [
+            3.42,
+            0.42,
+            0.43
+          ],
+          "center_gltf_m": [
+            0,
+            0.215,
+            4.15
+          ],
+          "size_gltf_m": [
+            3.42,
+            0.43,
+            0.42
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            -4.57,
+            0.11
+          ],
+          "size_blender_m": [
+            3.42,
+            0.42,
+            0.22
+          ],
+          "center_gltf_m": [
+            0,
+            0.11,
+            4.57
+          ],
+          "size_gltf_m": [
+            3.42,
+            0.22,
+            0.42
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            4.15,
+            0.215
+          ],
+          "size_blender_m": [
+            3.42,
+            0.42,
+            0.43
+          ],
+          "center_gltf_m": [
+            0,
+            0.215,
+            -4.15
+          ],
+          "size_gltf_m": [
+            3.42,
+            0.43,
+            0.42
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            0,
+            4.57,
+            0.11
+          ],
+          "size_blender_m": [
+            3.42,
+            0.42,
+            0.22
+          ],
+          "center_gltf_m": [
+            0,
+            0.11,
+            -4.57
+          ],
+          "size_gltf_m": [
+            3.42,
+            0.22,
+            0.42
+          ],
+          "kind": "step"
+        },
+        {
+          "center_blender_m": [
+            -1.62,
+            0,
+            1.04
+          ],
+          "size_blender_m": [
+            0.18,
+            7.5,
+            0.85
+          ],
+          "center_gltf_m": [
+            -1.62,
+            1.04,
+            0
+          ],
+          "size_gltf_m": [
+            0.18,
+            0.85,
+            7.5
+          ],
+          "kind": "rail"
+        },
+        {
+          "center_blender_m": [
+            1.62,
+            0,
+            1.04
+          ],
+          "size_blender_m": [
+            0.18,
+            7.5,
+            0.85
+          ],
+          "center_gltf_m": [
+            1.62,
+            1.04,
+            0
+          ],
+          "size_gltf_m": [
+            0.18,
+            0.85,
+            7.5
+          ],
+          "kind": "rail"
+        }
+      ],
+      "note": "約3m淨寬、橋面7.8m長，兩端另有低階踏步；橋面、踏步與護欄碰撞分離。場景需將低階踏步與地形接合。",
+      "collision_file": "collision/timber-bridge-proxy.glb",
+      "triangles": 4544,
+      "sha256": "0ef5ea9e324287516fe1ff6f19a315e99dd934dd52c676a165d3724590663e5d",
+      "bounds_gltf_m": {
+        "min": [
+          -1.875,
+          0.0,
+          -4.78000020980835
+        ],
+        "max": [
+          1.875,
+          1.5049999952316284,
+          4.78000020980835
+        ]
+      }
+    },
+    {
+      "id": "wayfinder-monument",
+      "title_zh": "風向紀念雕塑",
+      "file": "models/wayfinder-monument.glb",
+      "bytes": 98272,
+      "triangles_source": 1928,
+      "dimensions_blender_xyz_m": [
+        2.86,
+        2.86,
+        4.44
+      ],
+      "dimensions_gltf_xyz_m": [
+        2.86,
+        4.44,
+        2.86
+      ],
+      "collider_count": 2,
+      "colliders": [
+        {
+          "center_blender_m": [
+            0,
+            0,
+            0.45
+          ],
+          "size_blender_m": [
+            2.25,
+            2.25,
+            0.9
+          ],
+          "center_gltf_m": [
+            0,
+            0.45,
+            0
+          ],
+          "size_gltf_m": [
+            2.25,
+            0.9,
+            2.25
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            0,
+            0,
+            1.55
+          ],
+          "size_blender_m": [
+            0.8,
+            0.8,
+            1.4
+          ],
+          "center_gltf_m": [
+            0,
+            1.55,
+            0
+          ],
+          "size_gltf_m": [
+            0.8,
+            1.4,
+            0.8
+          ],
+          "kind": "solid"
+        }
+      ],
+      "note": "原創羅盤意象雕塑，不對應既有角色或官方造型；僅底座阻擋。",
+      "collision_file": "collision/wayfinder-monument-proxy.glb",
+      "triangles": 1928,
+      "sha256": "665119256d1d41fd00361375e169963cee3d86aebba5a08c562244acbf15311c",
+      "bounds_gltf_m": {
+        "min": [
+          -1.4299999475479126,
+          0.0,
+          -1.4299999475479126
+        ],
+        "max": [
+          1.4299999475479126,
+          4.440000057220459,
+          1.4299999475479126
+        ]
+      }
+    },
+    {
+      "id": "old-wood-tree",
+      "title_zh": "原創老林闊葉樹",
+      "file": "models/old-wood-tree.glb",
+      "bytes": 365736,
+      "triangles_source": 5192,
+      "dimensions_blender_xyz_m": [
+        9.846,
+        8.475,
+        8.368
+      ],
+      "dimensions_gltf_xyz_m": [
+        9.846,
+        8.368,
+        8.475
+      ],
+      "collider_count": 1,
+      "colliders": [
+        {
+          "center_blender_m": [
+            0.1,
+            0,
+            1.95
+          ],
+          "size_blender_m": [
+            1.1,
+            1.1,
+            3.9
+          ],
+          "center_gltf_m": [
+            0.1,
+            1.95,
+            0
+          ],
+          "size_gltf_m": [
+            1.1,
+            3.9,
+            1.1
+          ],
+          "kind": "trunk"
+        }
+      ],
+      "note": "樹幹、分叉、根系及多層冠層皆為幾何；近似樹幹碰撞，不阻擋整個樹冠。",
+      "collision_file": "collision/old-wood-tree-proxy.glb",
+      "triangles": 5192,
+      "sha256": "58e8f99c23466358a1179f09f392cbe2f8a04edeefc9547308667e5adc4e9675",
+      "bounds_gltf_m": {
+        "min": [
+          -4.736245155334473,
+          -0.05956200137734413,
+          -3.9758987426757812
+        ],
+        "max": [
+          5.110012531280518,
+          8.308913230895996,
+          4.4993577003479
+        ]
+      }
+    },
+    {
+      "id": "mossy-boulders",
+      "title_zh": "自然岩石與苔蘚",
+      "file": "models/mossy-boulders.glb",
+      "bytes": 153520,
+      "triangles_source": 1920,
+      "dimensions_blender_xyz_m": [
+        3.25,
+        1.833,
+        1.442
+      ],
+      "dimensions_gltf_xyz_m": [
+        3.25,
+        1.442,
+        1.833
+      ],
+      "collider_count": 2,
+      "colliders": [
+        {
+          "center_blender_m": [
+            -0.67,
+            0.08,
+            0.35519999999999996
+          ],
+          "size_blender_m": [
+            1.45,
+            1.0639999999999998,
+            0.7103999999999999
+          ],
+          "center_gltf_m": [
+            -0.67,
+            0.35519999999999996,
+            -0.08
+          ],
+          "size_gltf_m": [
+            1.45,
+            0.7103999999999999,
+            1.0639999999999998
+          ],
+          "kind": "rock"
+        },
+        {
+          "center_blender_m": [
+            0.75,
+            0.23,
+            0.2592
+          ],
+          "size_blender_m": [
+            0.986,
+            0.742,
+            0.5184
+          ],
+          "center_gltf_m": [
+            0.75,
+            0.2592,
+            -0.23
+          ],
+          "size_gltf_m": [
+            0.986,
+            0.5184,
+            0.742
+          ],
+          "kind": "rock"
+        }
+      ],
+      "note": "兩個中型岩塊及碎石，苔蘚為低面數附著幾何；碰撞採保守箱體。",
+      "collision_file": "collision/mossy-boulders-proxy.glb",
+      "triangles": 1920,
+      "sha256": "d1c02ee8e220a50433b1699254b606f4c7c6627aa4611e4d6290b0260f598687",
+      "bounds_gltf_m": {
+        "min": [
+          -1.768215537071228,
+          -0.2340756356716156,
+          -0.987902820110321
+        ],
+        "max": [
+          1.4815069437026978,
+          1.2074757814407349,
+          0.8446646928787231
+        ]
+      }
+    },
+    {
+      "id": "blueflower-clump",
+      "title_zh": "藍紫色野花草叢",
+      "file": "models/blueflower-clump.glb",
+      "bytes": 75408,
+      "triangles_source": 1208,
+      "dimensions_blender_xyz_m": [
+        1.335,
+        1.366,
+        0.591
+      ],
+      "dimensions_gltf_xyz_m": [
+        1.335,
+        0.591,
+        1.366
+      ],
+      "collider_count": 0,
+      "colliders": [],
+      "note": "花瓣、花莖與葉片為幾何；不設阻擋碰撞；分批實例化植被可減輕 draw calls。",
+      "triangles": 1208,
+      "sha256": "b45b67f0f482140a6aa4e6737cdacf0f1c7bad6898c395b62247112cc83eb049",
+      "bounds_gltf_m": {
+        "min": [
+          -0.6726090312004089,
+          -0.00251534441486001,
+          -0.6979281902313232
+        ],
+        "max": [
+          0.6622837781906128,
+          0.5881649255752563,
+          0.668039083480835
+        ]
+      }
+    },
+    {
+      "id": "labyrinth-corridor",
+      "title_zh": "深色石造迷宮通道模組",
+      "file": "models/labyrinth-corridor.glb",
+      "bytes": 531564,
+      "triangles_source": 9144,
+      "dimensions_blender_xyz_m": [
+        5.18,
+        6.8,
+        4.32
+      ],
+      "dimensions_gltf_xyz_m": [
+        5.18,
+        4.32,
+        6.8
+      ],
+      "collider_count": 5,
+      "colliders": [
+        {
+          "center_blender_m": [
+            -2.24,
+            0,
+            1.84
+          ],
+          "size_blender_m": [
+            0.45,
+            6.6,
+            3.68
+          ],
+          "center_gltf_m": [
+            -2.24,
+            1.84,
+            0
+          ],
+          "size_gltf_m": [
+            0.45,
+            3.68,
+            6.6
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            2.24,
+            0,
+            1.84
+          ],
+          "size_blender_m": [
+            0.45,
+            6.6,
+            3.68
+          ],
+          "center_gltf_m": [
+            2.24,
+            1.84,
+            0
+          ],
+          "size_gltf_m": [
+            0.45,
+            3.68,
+            6.6
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            0,
+            -2.95,
+            4.08
+          ],
+          "size_blender_m": [
+            3.9,
+            0.62,
+            0.28
+          ],
+          "center_gltf_m": [
+            0,
+            4.08,
+            2.95
+          ],
+          "size_gltf_m": [
+            3.9,
+            0.28,
+            0.62
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            0,
+            2.95,
+            4.08
+          ],
+          "size_blender_m": [
+            3.9,
+            0.62,
+            0.28
+          ],
+          "center_gltf_m": [
+            0,
+            4.08,
+            -2.95
+          ],
+          "size_gltf_m": [
+            3.9,
+            0.28,
+            0.62
+          ],
+          "kind": "solid"
+        },
+        {
+          "center_blender_m": [
+            0,
+            0,
+            0.045
+          ],
+          "size_blender_m": [
+            4.14,
+            6.67,
+            0.09
+          ],
+          "center_gltf_m": [
+            0,
+            0.045,
+            0
+          ],
+          "size_gltf_m": [
+            4.14,
+            0.09,
+            6.67
+          ],
+          "kind": "floor"
+        }
+      ],
+      "note": "雙側牆與前後門柱；路面 3.9m 寬、可從前後通行；拼裝至其他模組，並非原作迷宮場景。",
+      "collision_file": "collision/labyrinth-corridor-proxy.glb",
+      "triangles": 9144,
+      "sha256": "d0e8167fc430465cc29550390cef21040620055f20b6f9aed2dc64ed2c29edae",
+      "bounds_gltf_m": {
+        "min": [
+          -2.5900001525878906,
+          0.0,
+          -3.3299999237060547
+        ],
+        "max": [
+          2.5900001525878906,
+          4.319832801818848,
+          3.4700000286102295
+        ]
+      }
+    },
+    {
+      "id": "dry-stone-wall",
+      "title_zh": "乾砌石牆模組",
+      "file": "models/dry-stone-wall.glb",
+      "bytes": 103164,
+      "triangles_source": 1728,
+      "dimensions_blender_xyz_m": [
+        4.0,
+        0.54,
+        1.205
+      ],
+      "dimensions_gltf_xyz_m": [
+        4.0,
+        1.205,
+        0.54
+      ],
+      "collider_count": 1,
+      "colliders": [
+        {
+          "center_blender_m": [
+            0,
+            0,
+            0.6
+          ],
+          "size_blender_m": [
+            4,
+            0.5,
+            1.2
+          ],
+          "center_gltf_m": [
+            0,
+            0.6,
+            0
+          ],
+          "size_gltf_m": [
+            4,
+            1.2,
+            0.5
+          ],
+          "kind": "solid"
+        }
+      ],
+      "note": "4m寬、1.1m高，直線模組可旋轉與重複使用。",
+      "collision_file": "collision/dry-stone-wall-proxy.glb",
+      "triangles": 1728,
+      "sha256": "2a00b3e27c93735bab6950678027476900b48ada77af3f5f90add4bae79269e4",
+      "bounds_gltf_m": {
+        "min": [
+          -2.0,
+          0.0,
+          -0.27000001072883606
+        ],
+        "max": [
+          2.0,
+          1.2050000429153442,
+          0.27000001072883606
+        ]
+      }
+    }
+  ]
+}
