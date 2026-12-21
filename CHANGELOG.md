@@ -1,3 +1,8 @@
+# v0.1.1 — Kamdet exploration demo
+
+- 新增 kamdet/ 本地 WebGL 2 第一人稱可探索城鎮。10 種既有 GLB 資產、碰撞盒、地圖及地標。保留原始模型庫、生成器及工作室頁面。
+- 本次為獨立試作，未上傳或整合至官方專案；請查閱 kamdet/README.md 的驗證說明。
+
 # Changelog
 
 ## v0.1.0 — 2026-12-21

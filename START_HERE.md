@@ -1,3 +1,7 @@
+# v0.1.1 新增 Kamdet 探索入口
+
+先雙擊根目錄 index.html，再點「進入 Kamdet 3D Demo」。詳見 kamdet/README.md。
+
 # 開始使用與發布（Windows）
 
 ## 1. 本機試玩
