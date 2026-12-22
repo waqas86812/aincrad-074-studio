@@ -1,0 +1,17 @@
+spawn {"x":0,"z":57,"y":0,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 0,-39 {"x":0,"z":18.000000000000416,"y":0,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move -9,-1 {"x":-8.99999999999999,"z":17.000000000000387,"y":0,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move -12,0 {"x":-15.359999999999948,"z":17.000000000000387,"y":0.1,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 20,0 {"x":4.640000000000071,"z":17.000000000000387,"y":0,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 0,-69 {"x":0,"z":-11.999999999999533,"y":0.6399999999999999,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 0,-30 {"x":0,"z":-41.999999999999424,"y":0,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 0,-29 {"x":0,"z":-70.99999999999962,"y":0.09,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 8,0 {"x":8.000000000000009,"z":57,"y":0,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 0,-15 {"x":8.000000000000009,"z":48.60000000000018,"y":0,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 0,-48 {"x":0,"z":9.000000000000446,"y":0,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 6,0 {"x":6.000000000000004,"z":9.000000000000446,"y":0,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 0,-18 {"x":6.000000000000004,"z":-8.999999999999552,"y":0,"yaw":0,"seen":[],"frameCount":0,"drawCalls":142,"glError":0}
+move 0,-9 {"x":0,"z":48.00000000000019,"y":0,"yaw":0,"seen":[],"frameCount":2,"drawCalls":142,"glError":0}
+PASS: 10 GLBs, scene init, gate / inn / bridge / forest / labyrinth, boundaries, discover, mode toggle (mock).
+
+Native EGL OpenGL ES 3.2 Mesa (not browser): vertex/fragment compile PASS; main + depth programs linked PASS; gate/plaza/bluefield renders GL error 0x0. 10 original GLB binary equality checks PASS. Browser executable unavailable; browser interaction and performance not verified.
