@@ -1,3 +1,9 @@
+# v0.2.0 第三方程式與來源
+
+新版 Atlas 使用隨附的 Three.js 與附加元件，見 [MIT 條文](atlas/vendor/LICENSE.txt) 及 [資產來源](atlas/CREDITS.md)。以下記錄舊版。
+
+---
+
 # 授權及來源（維護者確認事項）
 
 - 既有模型及 Blender 腳本來自本次合作的 `SAO_Floor074_Original_3D_Asset_Kit_v0.1.zip`；保留其資產清單、原始碼及 AI 協作資訊。

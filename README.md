@@ -1,3 +1,10 @@
+# Aincrad 074 Studio · v0.2.0 Atlas
+
+從網站根目錄執行 `python -m http.server 8090 --bind 127.0.0.1`。用支援 WebGL 2 的瀏覽器開啟 [場景](http://127.0.0.1:8090/atlas/) 或 [模型庫](http://127.0.0.1:8090/atlas/?asset=amber-key)。Atlas 需要 HTTP。發佈 GitHub Pages 時選 Studio 倉庫的根目錄。
+詳見 [換圖規格](atlas/MAPS.md) 與 [來源](atlas/CREDITS.md)。舊 library.html 與 kamdet/ 為經典版，保留原本功能。下面為歷史版本文件。
+
+---
+
 # Aincrad 074 Studio — v0.1.0 Alpha
 
 獨立的非官方原創場景開發與展示工作室，由 @waqas86812 維護，起源於 SAO 100 Floors 第 074 層的程式化建模試作。它不是百層遊戲本體，也不宣稱官方授權或已整合。

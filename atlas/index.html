@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; connect-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<link rel="icon" href="../assets/scene-overview.jpg"><title>Atlas · 3D 模型庫與地圖 ｜ Aincrad Studio</title>
+<link rel="stylesheet" href="atlas.css">
+<header>
+<a class="brand" href="../index.html"><svg width="34" height="36" viewBox="0 0 40 44" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 2 37 12V31L20 42 3 31V12Z M3 12 20 22 37 12 M20 22V42 M11 17 28 7 M12 27 20 14 28 27" /></svg><b>AINCRAD<small>STUDIO　/　074</small></b></a>
+<nav><a href="?map=kamdet" id="mapTab">地圖總覽</a><a href="?asset=amber-key" id="modelTab">模型庫</a><a href="../generator.html">生成器 ↗</a></nav>
+<label class="button" id="open">＋ 匯入 GLB<input type="file" id="file" accept=".glb,.json" multiple hidden></label>
+</header>
+<main>
+<aside>
+<div id="maps" hidden>
+<small>01 &nbsp; / &nbsp; WORLD ATLAS</small>
+<h1>場景地圖</h1>
+<select id="choose" aria-label="地圖"></select>
+<div id="details"></div>
+<div class="line"></div>
+<small>02 &nbsp; / &nbsp; WAYPOINTS</small>
+<h2>地標視角</h2>
+<div id="places"></div>
+<div class="line"></div>
+<a class="jump" href="../kamdet/index.html">朵朵版 · 溪流與迷宮探索 ↗</a>
+<a class="jump" href="https://waqas86812.github.io/sao-100-floors/demos/floor-074/" target="_blank" rel="noopener">第 74 層 · 動態實機版 ↗</a>
+</div>
+<div id="models" hidden>
+<small>01 &nbsp; / &nbsp; ASSET SHELF</small>
+<h1>模型庫 <span id="total"></span></h1>
+<input type="search" id="search" placeholder="搜尋名稱或英文 ID" aria-label="搜尋">
+<div id="filter"></div>
+<div id="list"></div>
+</div>
+</aside>
+<section>
+<div id="viewport">
+<canvas id="view" tabindex="0" aria-label="3D 場景"></canvas>
+<div id="head"><small id="sub"></small><h2 id="name"></h2></div>
+<div id="tools">
+<button id="home">全景</button><button id="up">俯視</button><button id="walk">步行</button><button id="roof" hidden>掀頂</button><button id="hit">碰撞</button><button id="wire">線框</button><button id="photo">截圖</button>
+</div>
+<output id="message">載入場景中… 若直接解壓開啟，請改用啟動器或 HTTP。</output>
+<div id="move" hidden><button data-key="KeyW">↑</button><button data-key="KeyA">←</button><button data-key="KeyS">↓</button><button data-key="KeyD">→</button></div>
+<div id="help"></div>
+</div>
+<footer><div><small>METRES &nbsp; / &nbsp; X · Y · Z</small><div id="size">—</div></div><div><small>TRIANGLES</small><div id="tris">—</div></div><div id="links"></div></footer>
+</section>
+</main>
+<script type="module" src="atlas.js"></script>
+</html>

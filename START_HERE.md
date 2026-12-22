@@ -1,3 +1,9 @@
+# v0.2.0 Atlas
+
+新地圖與模型庫需要 HTTP。網站根目錄執行 `python -m http.server 8090 --bind 127.0.0.1`，再到 http://127.0.0.1:8090/atlas/ 。若拿到的是更新壓縮檔，請先看包外層的 START_HERE.md，切勿直接覆蓋既有倉庫。下方是過往版本資料。
+
+---
+
 # v0.1.1 新增 Kamdet 探索入口
 
 先雙擊根目錄 index.html，再點「進入 Kamdet 3D Demo」。詳見 kamdet/README.md。
